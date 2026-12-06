@@ -1,17 +1,31 @@
-# Hi, I am Jad Ghantous
+# Hi, I’m Jad Ghantous
 
-I am an engineer with an M.Sc. in Environmental and Land Engineering from the Politecnico di Torino. Today I work as a geospatial AI engineer. Before that, I was a researcher at the Politecnico di Torino, working as a geomatics engineer.
+[![Explore in 3D](https://img.shields.io/badge/3D_Interactive_Tree-Explore_Now-2e7d32?style=flat-square&logo=leaflet&logoColor=white)](https://jadghant.github.io/JadGhant-living-olive-tree/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--3817--3578-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-3817-3578)
 
-I come from Amioun, in the Koura district of North Lebanon, a land of olive groves, and I have a deep passion for olive trees and olive oil. Lebanon is home to some of the oldest olive trees on Earth, such as the Sisters of Noah in Bechealeh, believed to be thousands of years old. As living proof of my work, I grew a digital, mythical olive tree inspired by those legendary trees and by the villages of Lebanon.
+I am a **Geospatial AI Engineer** and the **Founder of Greenovation Engineer**, bridging Earth sciences, spatial data, and machine learning.
 
-### My living olive tree
+- **Current position:** Founder of *Greenovation Engineer* | Geospatial AI Engineer
+- **Previous position:** Geomatics Researcher at *Politecnico di Torino*
+- **Education:** M.Sc. in Environmental & Land Engineering (*Politecnico di Torino*) | Dual B.Sc. in Environmental Sciences & Civil Engineering (*University of Balamand*)
+- **Certifications:** Google & IBM Certificates in Data Science, Data Analytics, and Google AI (*Coursera*)
 
-[![My olive tree, grown from my GitHub contributions](https://jadghant.github.io/JadGhant-living-olive-tree/tree.jpg)](https://jadghant.github.io/JadGhant-living-olive-tree/)
+### Roots & Inspiration
+I come from **Amioun**, in the Koura district of North Lebanon—a region defined by ancient olive groves and a deep-rooted olive oil heritage. Lebanon is home to some of the oldest living olive trees on Earth, including the *Sisters of Noah* in Bechealeh, which have stood for millennia. 
 
-Every contribution I make, public or private, helps this tree flourish in a Lebanese mountain village. It is redrawn every day: my total contributions shape its size, the last 30 days its health, merged pull requests ripen into olives, and releases bring blossoms. The year's work is stored as olive oil beside it: each past month a bottle, each past year a clay jar, this month the demijohn at the elder's side.
-
-**[Walk around it in 3D](https://jadghant.github.io/JadGhant-living-olive-tree/)**, tap the tree to see its sap rise, and tap the oil to see it glow.
+Inspired by these legendary trees and the mountain villages of Lebanon, I built a digital, living olive tree that grows directly from my code and academic research.
 
 ---
 
-Built by Eng. Jad Ghantous
+### My Living Olive Tree
+
+[![My olive tree, grown from my GitHub contributions](https://jadghant.github.io/JadGhant-living-olive-tree/tree.jpg)](https://jadghant.github.io/JadGhant-living-olive-tree/)
+
+Redrawn every day, this 3D Lebanese mountain village ecosystem is a real-time reflection of my GitHub and research activity:
+
+- **Tree Size & Health:** Shaped by my total contributions (public & private) and my activity over the last 30 days.
+- **Olives & Blossoms:** Merged pull requests ripen into olives; new releases bring blossoms.
+- **The Harvest (Olive Oil):** Past months are bottled, past years fill clay jars, and the current month fills the demijohn beside the elder.
+- **Academic Impact:** Citations from my [ORCID record](https://orcid.org/0009-0001-3817-3578) pour into a sealed clay jar at the elder's side.
+
+**[Walk around the tree in 3D](https://jadghant.github.io/JadGhant-living-olive-tree/)** — *tap the trunk to watch the sap rise, and tap the oil jars to make them glow.*
